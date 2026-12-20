@@ -1,5 +1,6 @@
 import io
 import json
+import socket
 import unittest
 from contextlib import redirect_stdout
 from unittest.mock import patch
